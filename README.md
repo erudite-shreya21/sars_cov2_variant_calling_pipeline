@@ -43,7 +43,7 @@ Starting from raw sequencing reads (FASTQ), the pipeline performs quality contro
 
 ## Key Output
 
-* **output.vcf** – Contains detected genomic variants relative to the SARS-CoV-2 reference genome
+* **sarscov2_variants.vcf** – Contains detected genomic variants relative to the SARS-CoV-2 reference genome
 
 ---
 
